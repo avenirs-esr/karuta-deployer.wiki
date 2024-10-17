@@ -130,7 +130,7 @@ Voici la vidéo d'installation du "module KAPC+ APC" : https://pod.recia.fr/vide
 Et ensuite il faudra suivre la vidéo concernant l'installation du "module KAPC+ Projet de vie" :
 https://pod.recia.fr/video/0195-avenirs-tuto-installation-zip-projet-de-vie/
 
-D'autres guides d'utilisation et de paramétrages sont disponible sur le site Avenir(s) : https://avenirs-esr.fr/
+D'autres guides d'utilisation et de paramétrage sont disponibles sur le site Avenir(s) : https://avenirs-esr.fr/
 
 Exemple pour l'installation : 
 ![XzCPaQy](https://github.com/user-attachments/assets/0bd50feb-c5b0-40d8-a011-e5936d773d1e)

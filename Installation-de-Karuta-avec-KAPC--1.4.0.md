@@ -118,7 +118,7 @@ max_heap_table_size=2G
 
 **SURTOUT NE PAS IMPORTER LES AUTRES FICHIERS FAIT POUR LES MIGRATIONS UNIQUEMENT**
 
-## Installation des zips dans Karuta
+### Installation des zips dans Karuta
 
 L'installation du "module KAPC+ APC" et du "module KAPC+ Projet" de vie se passe en deux étapes.
 Il faut d'abord installer le "module KAPC+ APC" pour ensuite pouvoir installer le "module KAPC+ Projet de vie". Vous pouvez installer et utiliser seulement le "module KAPC+ APC" mais le "module KAPC+ Projet de vie" est dépendant du "module KAPC+ APC".

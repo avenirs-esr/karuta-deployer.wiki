@@ -1,9 +1,8 @@
-**INFORMATIONS COMPLEMENTAIRES**
-**MIGRATION 1.3.5 vers 1.4**
-
 **0 -  ATTENTION, toutes les actions dans les portfolios étudiants seront soumises/figées et ne pourront plus être utilisées mais aussi les demandes de feedbacks et d’évaluations en attente dans les tableaux de bord enseignants disparaîtront.  (mais pas celles qui sont dans l’historique)**
 **Il est conseillé d’attendre la fin d’une session d’évaluation (fin de trimestre/fin d’année par exemple) pour effectuer la migration.**
 **Durant le processus de migration toutes les personnalisations effectuées dans votre dossier KAPC+ 1.3.5 (personnalisation des modèles de portfolios par exemple) ne seront pas automatiquement reprises. Il faudra les reporter dans les nouveaux modèles du dossier KAPC+ 1.4, rattacher de nouveau les proxys dans les modèles étudiants (comment rattacher les proxys est décrit dans le portfolio « Formulaires APC ») et redéposer votre fichier de CGU personnalisé dans le modèle de portfolio étudiant.**
+
+## MIGRATION 1.3.5 vers 1.4
 
 Rendez-vous sur https://github.com/avenirs-esr/karuta-deployer/tree/main/etc/model puis télécharger les zips :
 -	[3-kapc-1-4-0-modeles.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/3-kapc-1-4-0-modeles.zip)
@@ -46,6 +45,7 @@ Une fois la migration effectuée il faudra réaliser les paramétrages et créat
 
 ![Picture (4)](https://github.com/user-attachments/assets/22971603-34fe-4f11-9679-2a500e3ec226)
 
-Rappel du mode de fonctionnement de KAPC+ (présent dans les pages bienvenue des portfolios « Formulaire » et « Quickstart » aussi bien APC que Projet de vie) qui concernent la création des portfolios :
+## Rappel du mode de fonctionnement de KAPC+ 
+Ce rappel est présent dans les pages bienvenue des portfolios « Formulaire » et « Quickstart » aussi bien APC que Projet de vie) qui concernent la création des portfolios :
 
 ![Picture (5)](https://github.com/user-attachments/assets/a837623b-dd74-45c7-b57f-482501ce90b8)

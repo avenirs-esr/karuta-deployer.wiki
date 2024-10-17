@@ -1,5 +1,5 @@
-# INFORMATIONS COMPLEMENTAIRES
-# MIGRATION 1.3.5 vers 1.4
+**INFORMATIONS COMPLEMENTAIRES**
+**MIGRATION 1.3.5 vers 1.4**
 
 **0 -  ATTENTION, toutes les actions dans les portfolios étudiants seront soumises/figées et ne pourront plus être utilisées mais aussi les demandes de feedbacks et d’évaluations en attente dans les tableaux de bord enseignants disparaîtront.  (mais pas celles qui sont dans l’historique)**
 **Il est conseillé d’attendre la fin d’une session d’évaluation (fin de trimestre/fin d’année par exemple) pour effectuer la migration.**
@@ -30,7 +30,7 @@ La marche à suivre pour effectuer la migration est présente dans le dossier «
 
 ![Picture (2)](https://github.com/user-attachments/assets/d6d1ce56-4f32-47f7-b650-6bdbef28d4c8)
 
-**# Facultatif mais important**
+**Facultatif mais important**
 
 En complément vous pouvez aussi vider la table des vecteurs pour s’assurer que l’ensemble des demandes de feedbacks et d’évaluations disparaissent des tableaux de bords des enseignants ce qui permettra d’avoir une installation la plus propre possible. Mais alors l’historique des demandes et évaluations répondues sera perdu.
 

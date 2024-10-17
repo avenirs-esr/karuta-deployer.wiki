@@ -1,9 +1,13 @@
 ## Notes importantes
 
-**ATTENTION, toutes les actions dans les portfolios étudiants seront soumises/figées et ne pourront plus être utilisées mais aussi les demandes de feedbacks et d’évaluations en attente dans les tableaux de bord enseignants disparaîtront.  (mais pas celles qui sont dans l’historique)**
-**Il est conseillé d’attendre la fin d’une session d’évaluation (fin de trimestre/fin d’année par exemple) pour effectuer la migration.**
-**Durant le processus de migration toutes les personnalisations effectuées dans votre dossier KAPC+ 1.3.5 (personnalisation des modèles de portfolios par exemple) ne seront pas automatiquement reprises. Il faudra les reporter dans les nouveaux modèles du dossier KAPC+ 1.4, rattacher de nouveau les proxys dans les modèles étudiants (comment rattacher les proxys est décrit dans le portfolio « Formulaires APC ») et redéposer votre fichier de CGU personnalisé dans le modèle de portfolio étudiant.**
-**Nous rappelons qu'il est important de sauvegarder la base de données + le répertoire des datas + la configuration actuelle avant de procéder à la mise à jour. Un retour arrière peut être nécessaire en cas d'un problème rencontré durant la procédure !**
+**ATTENTION**
+* Toutes les actions dans les portfolios étudiants seront soumises/figées et ne pourront plus être utilisées mais aussi les demandes de feedbacks et d’évaluations en attente dans les tableaux de bord enseignants disparaîtront.  (mais pas celles qui sont dans l’historique)
+
+* Il est conseillé d’attendre la fin d’une session d’évaluation (fin de trimestre/fin d’année par exemple) pour effectuer la migration.
+
+* Durant le processus de migration toutes les personnalisations effectuées dans votre dossier KAPC+ 1.3.5 (personnalisation des modèles de portfolios par exemple) ne seront pas automatiquement reprises. Il faudra les reporter dans les nouveaux modèles du dossier KAPC+ 1.4, rattacher de nouveau les proxys dans les modèles étudiants (comment rattacher les proxys est décrit dans le portfolio « Formulaires APC ») et redéposer votre fichier de CGU personnalisé dans le modèle de portfolio étudiant.
+
+* Nous rappelons qu'il est important de sauvegarder la base de données + le répertoire des datas + la configuration actuelle avant de procéder à la mise à jour. Un retour arrière peut être nécessaire en cas d'un problème rencontré durant la procédure !
 
 ## MIGRATION 1.3.5 vers 1.4
 

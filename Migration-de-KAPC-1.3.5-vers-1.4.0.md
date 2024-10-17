@@ -35,7 +35,7 @@ De nouveau, en haut à gauche, cliquer sur « Importer un modèle ou dossier .z
 
 La marche à suivre pour effectuer la migration est présente dans le dossier « Module de migration KAPC 1.3.5 à 1.4 (Projet de vie) » puis dans le portfolio « Instructions migration de KAPC 1.3.5 à 1.4 » :
 
-![Picture (1)](https://github.com/user-attachments/assets/08a86a03-b97c-4f21-a53c-aa08fec3625d)
+![image](https://github.com/user-attachments/assets/62181116-e9c2-492c-9fbb-25d3576b15be)
 
 **Il suffira de suivre l’ensemble des 7 étapes inscrites dans ce portfolio pour pouvoir effectuer la migration de la 1.3.5 vers la 1.4.**
 

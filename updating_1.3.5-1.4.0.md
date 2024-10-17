@@ -21,6 +21,7 @@ La marche à suivre pour effectuer la migration est présente dans le dossier «
 
 **Il suffira de suivre l’ensemble des 7 étapes inscrites dans ce portfolio pour pouvoir effectuer la migration de la 1.3.5 vers la 1.4.**
 
+Voici l'utilisation des zips que vous avez téléchargé : 
 -	Le zip « karuta-configuration-tech-for-only-migration-kapc-1-3-5-a-1-4-0.zip » et à ouvrir et ses fichiers .js et .css sont à utiliser pour l’étape « Étape 1 : Mise à jour portfolio KARUTA-CONFIG »
 -	Le zip « 3-kapc-1-4-0-modeles.zip » est à utiliser pour l’étape « Étape 2 : Mise à jour modèles KAPC »
 -	Le zip « 4-europass.zip » est à utiliser pour l’étape « Étape 3 : Import module Europass »

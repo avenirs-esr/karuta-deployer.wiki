@@ -19,7 +19,27 @@ Rendez-vous sur https://github.com/avenirs-esr/karuta-deployer/tree/main/etc/mod
 
 **Aucun autre zip n'est nécessaire**
 
-## Déroulé
+## Mise à jour du backend
+
+À partir du dossier du karuta-deployer gérant le déploiement des applicatifs Karuta:
+
+```bash
+# Stocker temporairement les changements apportés pour la configuration et mettre à jour les index remote du projet
+git stash && git fetch --all
+# Se baser sur la version du projet pour être à jour
+git checkout -b v1.0.8 v1.0.8 
+# réappliquer les modifications pour la configuration
+git stash --apply
+# vérifier les fichiers _init.js et configKaruta.properties sur les quelques rares nouveaux paramètres à reporter qui sont à laisser tel quel, leur présence est juste requise.
+./gradlew tomcatInstall
+./gradlew tomcatDeploy
+./gradlew deployKarutaConfig
+
+```
+
+Puis simplement relancer le tomcat !
+
+## Mise à jour du frontend
 
 Aller sur votre serveur et commencer par supprimer le dossier "KARUTA" : 
 

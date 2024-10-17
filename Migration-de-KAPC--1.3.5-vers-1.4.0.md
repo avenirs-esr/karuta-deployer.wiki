@@ -6,7 +6,7 @@
 
 * Durant le processus de migration toutes les personnalisations effectuées dans votre dossier KAPC+ 1.3.5 (personnalisation des modèles de portfolios par exemple) ne seront pas automatiquement reprises. Il faudra les reporter dans les nouveaux modèles du dossier KAPC+ 1.4, rattacher de nouveau les proxys dans les modèles étudiants (comment rattacher les proxys est décrit dans le portfolio « Formulaires APC ») et redéposer votre fichier de CGU personnalisé dans le modèle de portfolio étudiant.
 
-Nous rappelons qu'il est important de sauvegarder la base de données + le répertoire des datas + la configuration actuelle avant de procéder à la mise à jour. Un retour arrière peut être nécessaire en cas d'un problème rencontré durant la procédure !
+**Nous rappelons qu'il est important de sauvegarder la base de données + le répertoire des datas + la configuration actuelle avant de procéder à la mise à jour. Un retour arrière peut être nécessaire en cas d'un problème rencontré durant la procédure !**
 
 ## Pré-requis
 

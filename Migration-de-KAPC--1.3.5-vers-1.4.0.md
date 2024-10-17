@@ -16,7 +16,7 @@ Rendez-vous sur https://github.com/avenirs-esr/karuta-deployer/tree/main/etc/mod
 -	[karuta-configuration-tech-for-only-migration-kapc-1-3-5-a-1-4-0.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/karuta-configuration-tech-for-only-migration-kapc-1-3-5-a-1-4-0.zip)
 -	[4-europass.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/4-europass.zip)
 
-**Aucun autre zip n'est nécessaire !**
+**Aucun autre zip n'est nécessaire**
 
 ## Déroulé
 

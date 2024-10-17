@@ -26,6 +26,7 @@ Aller sur votre serveur et commencer par supprimer le dossier "Karuta" :
 ![image](https://github.com/user-attachments/assets/f922dca5-79b1-4ee9-a6d8-245e2f898008)
 
 Puis, en haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip "1-karuta-2024-02-09.zip" en cliquant sur : 
+
 ![Picture](https://github.com/user-attachments/assets/1dfa779f-23c8-470f-8411-848330606f05)
 
 De nouveau en haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip « [module-passage-1-3-5-a-1-4-0.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/module-passage-1-3-5-a-1-4-0.zip) » : 

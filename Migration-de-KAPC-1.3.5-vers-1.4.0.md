@@ -21,7 +21,7 @@ Rendez-vous sur https://github.com/avenirs-esr/karuta-deployer/tree/main/etc/mod
 
 ## Déroulé
 
-Aller sur votre serveur et commencer par supprimer le dossier "Karuta" : 
+Aller sur votre serveur et commencer par supprimer le dossier "KARUTA" : 
 
 ![image](https://github.com/user-attachments/assets/f922dca5-79b1-4ee9-a6d8-245e2f898008)
 

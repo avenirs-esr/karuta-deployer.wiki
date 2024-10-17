@@ -1,5 +1,3 @@
-# Installation et démarrage avec Karuta + KAPC 1.3.5
-
 ## Installation des services
 
 ### Pré-requis:

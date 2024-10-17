@@ -1,5 +1,5 @@
-**# INFORMATIONS COMPLEMENTAIRES **
-**# MIGRATION 1.3.5 vers 1.4**
+# INFORMATIONS COMPLEMENTAIRES
+# MIGRATION 1.3.5 vers 1.4
 
 **0 -  ATTENTION, toutes les actions dans les portfolios étudiants seront soumises/figées et ne pourront plus être utilisées mais aussi les demandes de feedbacks et d’évaluations en attente dans les tableaux de bord enseignants disparaîtront.  (mais pas celles qui sont dans l’historique)**
 **Il est conseillé d’attendre la fin d’une session d’évaluation (fin de trimestre/fin d’année par exemple) pour effectuer la migration.**
@@ -19,14 +19,14 @@ La marche à suivre pour effectuer la migration est présente dans le dossier «
 
 ![Picture (1)](https://github.com/user-attachments/assets/08a86a03-b97c-4f21-a53c-aa08fec3625d)
 
-Il suffira de suivre l’ensemble des 7 étapes inscrites dans ce portfolio pour pouvoir effectuer la migration de la 1.3.5 vers la 1.4.
+**Il suffira de suivre l’ensemble des 7 étapes inscrites dans ce portfolio pour pouvoir effectuer la migration de la 1.3.5 vers la 1.4.**
 
 -	Le zip « karuta-configuration-tech-for-only-migration-kapc-1-3-5-a-1-4-0.zip » et à ouvrir et ses fichiers .js et .css sont à utiliser pour l’étape « Étape 1 : Mise à jour portfolio KARUTA-CONFIG »
 -	Le zip « 3-kapc-1-4-0-modeles.zip » est à utiliser pour l’étape « Étape 2 : Mise à jour modèles KAPC »
 -	Le zip « 4-europass.zip » est à utiliser pour l’étape « Étape 3 : Import module Europass »
 
 
--	Point d’attention : L’exécution du script de batch (quand vous cliquez sur « exécuter ») des étapes 6 et 7 de la mise à jour des portfolios étudiants et enseignants peut être assez long (plus de 30 min si vous avez beaucoup de portfolios), il faut attendre l’apparition de ce pop-up qui indique la fin de l’exécution du batch avant de passer à l’étape suivante : 
+**Point d’attention** : L’exécution du script de batch (quand vous cliquez sur « exécuter ») des étapes 6 et 7 de la mise à jour des portfolios étudiants et enseignants peut être assez long (plus de 30 min si vous avez beaucoup de portfolios), il faut attendre l’apparition de ce pop-up qui indique la fin de l’exécution du batch avant de passer à l’étape suivante : 
 
 ![Picture (2)](https://github.com/user-attachments/assets/d6d1ce56-4f32-47f7-b650-6bdbef28d4c8)
 
@@ -39,7 +39,7 @@ Pour vider la table des vecteurs, aller dans « KARUTA - CONFIGURATION - TECH�
 ![Picture (3)](https://github.com/user-attachments/assets/0ea1ab0d-c003-4a97-b3cf-2e73d5574a91)
 
 Autre alternative pour vider la table des vecteurs, cela passe par la commande serveur (à voir avec votre technicien responsable de l’installation du serveur) :
-mysql -h${sql.server.host} -u ${user} -p ${password} ${database} -e "TRUNCATE TABLE vector_table;"
+`mysql -h${sql.server.host} -u ${user} -p ${password} ${database} -e "TRUNCATE TABLE vector_table;"`
 
 Une fois la migration effectuée il faudra réaliser les paramétrages et créations de comptes liés au module projet de vie en suivant les indications disponibles ici :
 

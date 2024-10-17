@@ -40,6 +40,15 @@ Voici l'utilisation des zips que vous avez téléchargé :
 
 ![Picture (2)](https://github.com/user-attachments/assets/d6d1ce56-4f32-47f7-b650-6bdbef28d4c8)
 
+Une fois la migration effectuée il faudra réaliser les paramétrages et créations de comptes liés au module projet de vie en suivant les indications disponibles ici :
+
+![Picture (4)](https://github.com/user-attachments/assets/22971603-34fe-4f11-9679-2a500e3ec226)
+
+## Rappel du mode de fonctionnement de KAPC+ 
+Ce rappel est présent dans les pages bienvenue des portfolios « Formulaire » et « Quickstart » aussi bien APC que Projet de vie) qui concernent la création des portfolios :
+
+![Picture (5)](https://github.com/user-attachments/assets/a837623b-dd74-45c7-b57f-482501ce90b8)
+
 ## Très important pour une mise à jour saine
 
 Vous pouvez aussi vider la table des vecteurs pour s’assurer que l’ensemble des demandes de feedbacks et d’évaluations disparaissent des tableaux de bords des enseignants ce qui permettra d’avoir une installation la plus propre possible. Mais alors l’historique des demandes et évaluations répondues sera perdu.
@@ -50,13 +59,3 @@ Pour vider la table des vecteurs, aller dans « KARUTA - CONFIGURATION - TECH�
 
 Autre alternative pour vider la table des vecteurs, cela passe par la commande serveur (à voir avec votre technicien responsable de l’installation du serveur) :
 `mysql -h${sql.server.host} -u ${user} -p ${password} ${database} -e "TRUNCATE TABLE vector_table;"`
-
-Une fois la migration effectuée il faudra réaliser les paramétrages et créations de comptes liés au module projet de vie en suivant les indications disponibles ici :
-
-![Picture (4)](https://github.com/user-attachments/assets/22971603-34fe-4f11-9679-2a500e3ec226)
-
-## Rappel du mode de fonctionnement de KAPC+ 
-Ce rappel est présent dans les pages bienvenue des portfolios « Formulaire » et « Quickstart » aussi bien APC que Projet de vie) qui concernent la création des portfolios :
-
-![Picture (5)](https://github.com/user-attachments/assets/a837623b-dd74-45c7-b57f-482501ce90b8)
-

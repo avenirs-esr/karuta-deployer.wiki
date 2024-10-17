@@ -1,6 +1,6 @@
 ## Installation des services
 
-### Pré-requis:
+### Pré-requis
 Vous devez disposer d'un serveur où installer les applicatifs + un SGBD (type mariadb) + un frontal (type apache/nginx/ha-proxy avec nom de domaine en https)
 
 1. Accès à un serveur Linux où installer Karuta
@@ -21,7 +21,7 @@ max_heap_table_size=2G
 6. Configuration du serveur CAS afin d'autoriser le service (avec le nom DNS et + selon règles interne)
 7. Paramètres SMTP afin de configurer l'envoie de mails à partir de karuta
 
-### Déroulé:
+### Déroulé
 
 1. Récupération des sources
    * `git clone https://github.com/avenirs-esr/karuta-deployer.git`

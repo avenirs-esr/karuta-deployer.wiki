@@ -25,11 +25,11 @@ Aller sur votre serveur et commencer par supprimer le dossier "Karuta" :
 
 ![image](https://github.com/user-attachments/assets/f922dca5-79b1-4ee9-a6d8-245e2f898008)
 
-Puis, en haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip "1-karuta-2024-02-09.zip" en cliquant sur : 
+Puis, en haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip [1-karuta-2024-02-09.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/1-karuta-2024-02-09.zip): 
 
 ![Picture](https://github.com/user-attachments/assets/1dfa779f-23c8-470f-8411-848330606f05)
 
-De nouveau en haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip « [module-passage-1-3-5-a-1-4-0.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/module-passage-1-3-5-a-1-4-0.zip) » : 
+De nouveau, en haut à gauche, cliquer sur « Importer un modèle ou dossier .zip » et sélectionner cette fois-ci le zip « [module-passage-1-3-5-a-1-4-0.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/module-passage-1-3-5-a-1-4-0.zip) » : 
 
 ![Picture](https://github.com/user-attachments/assets/1dfa779f-23c8-470f-8411-848330606f05)
 
@@ -37,7 +37,7 @@ La marche à suivre pour effectuer la migration est présente dans le dossier «
 
 ![Picture (1)](https://github.com/user-attachments/assets/08a86a03-b97c-4f21-a53c-aa08fec3625d)
 
-**Ensuite, il suffira de suivre l’ensemble des 7 étapes inscrites dans ce portfolio pour pouvoir effectuer la migration de la 1.3.5 vers la 1.4.**
+**Il suffira de suivre l’ensemble des 7 étapes inscrites dans ce portfolio pour pouvoir effectuer la migration de la 1.3.5 vers la 1.4.**
 
 Voici l'utilisation des zips que vous avez téléchargé : 
 -	Le zip « karuta-configuration-tech-for-only-migration-kapc-1-3-5-a-1-4-0.zip » et à ouvrir et ses fichiers .js et .css sont à utiliser pour l’étape « Étape 1 : Mise à jour portfolio KARUTA-CONFIG »

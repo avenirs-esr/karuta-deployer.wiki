@@ -31,9 +31,9 @@ Voici l'utilisation des zips que vous avez téléchargé :
 
 ![Picture (2)](https://github.com/user-attachments/assets/d6d1ce56-4f32-47f7-b650-6bdbef28d4c8)
 
-**Facultatif mais important**
+**Très important pour une mise à jour saine**
 
-En complément vous pouvez aussi vider la table des vecteurs pour s’assurer que l’ensemble des demandes de feedbacks et d’évaluations disparaissent des tableaux de bords des enseignants ce qui permettra d’avoir une installation la plus propre possible. Mais alors l’historique des demandes et évaluations répondues sera perdu.
+Vous pouvez aussi vider la table des vecteurs pour s’assurer que l’ensemble des demandes de feedbacks et d’évaluations disparaissent des tableaux de bords des enseignants ce qui permettra d’avoir une installation la plus propre possible. Mais alors l’historique des demandes et évaluations répondues sera perdu.
 
 Pour vider la table des vecteurs, aller dans « KARUTA - CONFIGURATION - TECH », page « Vecteurs », cliquer sur le petit crayon et choisissez la date du jour + 1 jour puis cliquer sur « Supprimer les vecteurs antérieurs à cette date » :
 

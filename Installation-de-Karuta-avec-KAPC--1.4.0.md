@@ -134,4 +134,4 @@ https://pod.recia.fr/video/0195-avenirs-tuto-installation-zip-projet-de-vie/
 Attention un enseignant ne peut pas être conseiller et inversement, ce sont deux rôles bien distincts. Les conseillers sont sélectionnables par les étudiants de l’ensemble des formations présentes sur votre serveur tandis que les enseignants ne sont sélectionnables que pour la/leur(s) formations que vous leur avaient attribuées.
 
 Ainsi le conseiller a pour rôle de guider, d’accompagner et donner des indications aux étudiants sous forme de feedback, uniquement, dans le portfolio projet de vie tandis que l’enseignant peut éventuellement donner des feedbacks dans le portfolio projet de vie mais surtout évalue les actions et compétences dans le portfolio APC.
-En résumé dans KAPC+ le conseiller à un rôle d'accompagnateur et l'enseignant a un rôle d'évaluateur."
+En résumé dans KAPC+ le conseiller à un rôle d'accompagnateur et l'enseignant a un rôle d'évaluateur.

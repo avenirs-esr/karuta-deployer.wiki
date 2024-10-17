@@ -11,8 +11,8 @@
 ## Pré-requis
 
 Rendez-vous sur https://github.com/avenirs-esr/karuta-deployer/tree/main/etc/model puis télécharger les zips : 
--       [1-karuta-2024-02-09.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/1-karuta-2024-02-09.zip)
--       [3-kapc-1-4-0-modeles.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/3-kapc-1-4-0-modeles.zip)
+-	[1-karuta-2024-02-09.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/1-karuta-2024-02-09.zip)
+-	[3-kapc-1-4-0-modeles.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/3-kapc-1-4-0-modeles.zip)
 -	[module-passage-1-3-5-a-1-4-0.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/module-passage-1-3-5-a-1-4-0.zip)
 -	[karuta-configuration-tech-for-only-migration-kapc-1-3-5-a-1-4-0.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/karuta-configuration-tech-for-only-migration-kapc-1-3-5-a-1-4-0.zip)
 -	[4-europass.zip](https://github.com/avenirs-esr/karuta-deployer/blob/main/etc/model/4-europass.zip)

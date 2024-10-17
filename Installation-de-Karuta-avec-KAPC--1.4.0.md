@@ -117,3 +117,19 @@ max_heap_table_size=2G
    6. Puis respecter la marche à suivre dans « Formulaire KAPC+ » ou bien «QUICKSTART»
 
 **SURTOUT NE PAS IMPORTER LES AUTRES FICHIERS FAIT POUR LES MIGRATIONS UNIQUEMENT**
+
+## Installation des zips dans Karuta
+
+L'installation du "module KAPC+ APC" et du "module KAPC+ Projet" de vie se passe en deux étapes.
+Il faut d'abord installer le "module KAPC+ APC" pour ensuite pouvoir installer le "module KAPC+ Projet de vie". Vous pouvez installer et utiliser seulement le "module KAPC+ APC" mais le "module KAPC+ Projet de vie" est dépendant du "module KAPC+ APC".
+
+Voici la vidéo d'installation du "module KAPC+ APC" : https://pod.recia.fr/video/0149-tuto-installation-zip-kapc/
+
+Et ensuite il faudra suivre la vidéo concernant l'installation du "module KAPC+ Projet de vie" :
+https://pod.recia.fr/video/0195-avenirs-tuto-installation-zip-projet-de-vie/
+
+**Information supplémentaire :** 
+Attention un enseignant ne peut pas être conseiller et inversement, ce sont deux rôles bien distincts. Les conseillers sont sélectionnables par les étudiants de l’ensemble des formations présentes sur votre serveur tandis que les enseignants ne sont sélectionnables que pour la/leur(s) formations que vous leur avaient attribuées.
+
+Ainsi le conseiller a pour rôle de guider, d’accompagner et donner des indications aux étudiants sous forme de feedback, uniquement, dans le portfolio projet de vie tandis que l’enseignant peut éventuellement donner des feedbacks dans le portfolio projet de vie mais surtout évalue les actions et compétences dans le portfolio APC.
+En résumé dans KAPC+ le conseiller à un rôle d'accompagnateur et l'enseignant a un rôle d'évaluateur."

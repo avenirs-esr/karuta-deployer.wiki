@@ -5,7 +5,7 @@
     - [1ère façon: En se connectant à la BDD](#1ère-façon-en-se-connectant-à-la-bdd)
     - [2ème méthode: En exécutant uniquement des commandes shell](#2ème-méthode-en-exécutant-uniquement-des-commandes-shell)
   - [3. Configuration des chemins de déploiement](#3-configuration-des-chemins-de-déploiement)
-  - [4. Configuration des contextes applicatifs, dans `etc/tomcat/conf/server.xml`](#4-configuration-des-contextes-applicatifs-dans-etctomcatconfserverxml)
+  - [4. Configuration des contextes applicatifs du tomcat](#4-configuration-des-contextes-applicatifs-du-tomcat)
   - [5. Configuration complémentaire de tomcat](#5-configuration-complémentaire-de-tomcat)
   - [6. Paramétrage des applications karuta](#6-paramétrage-des-applications-karuta)
   - [7. Configuration du frontal](#7-configuration-du-frontal)
@@ -77,9 +77,10 @@ max_heap_table_size=2G
    * éditer `build.properties` # spécifier les chemins de déploiement - par défaut déploiement dans un répertoire sous `/opt/${user}` appartenant à l'utilisateur en écriture
      * décommenter `project.home` pour spécifier le répertoire créé au préalable, où se trouveront les configs et des datas (de préférence un montage netapp pour faire du load-balancing) - peut-être géré par variable d'environnement
      * `karuta.appliNames` utile si on déploie plusieurs instances et des uri différentes de celle par défaut
-### 4. Configuration des contextes applicatifs, dans `etc/tomcat/conf/server.xml`
-   * configuration du pool JNDI BDD en décommentant la ressource et en configurant le user/mdp/url
-   * ajouter les `context` nécessaires en fonction du `karuta.appliNames` # optionnel
+### 4. Configuration des contextes applicatifs du tomcat
+   * éditer `etc/tomcat/conf/server.xml`
+     * configuration du pool JNDI BDD en décommentant la ressource et en configurant le user/mdp/url
+     * ajouter les `context` nécessaires en fonction du `karuta.appliNames` # optionnel
 ### 5. Configuration complémentaire de tomcat
    * éditer `etc/tomcat/conf/tomcat-users.xml` pour changer le mdp du user manager
    * tuner la jvm via `etc/tomcat/bin/setenv.sh` cf préconisations du projet sur github

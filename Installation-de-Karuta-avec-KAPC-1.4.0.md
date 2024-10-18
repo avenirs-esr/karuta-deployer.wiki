@@ -2,6 +2,8 @@
   - [0. Pré-requis](#0-pré-requis)
   - [1. Récupération des sources](#1-récupération-des-sources)
   - [2. Initialisation de la BDD](#2-initialisation-de-la-bdd)
+    - [1ère façon: En se connectant à la BDD](#1ère-façon-en-se-connectant-à-la-bdd)
+    - [2ème méthode: En exécutant uniquement des commandes shell](#2ème-méthode-en-exécutant-uniquement-des-commandes-shell)
   - [3. Configuration des chemins de déploiement](#3-configuration-des-chemins-de-déploiement)
   - [4. Configuration des contextes applicatifs, dans `etc/tomcat/conf/server.xml`](#4-configuration-des-contextes-applicatifs-dans-etctomcatconfserverxml)
   - [5. Configuration complémentaire de tomcat](#5-configuration-complémentaire-de-tomcat)
@@ -15,6 +17,10 @@
 - [Installation des zips dans Karuta](#installation-des-zips-dans-karuta)
 
 ## Installation des services
+
+Cette installation a été enregistrée lors de précédents ateliers, vous pouvez suivre le déroulé en vidéo en vous référent à cette documentation car peut d'éléments changent.
+* [Vidéo atelier installation Karuta + KAPC+ 1.3.5](https://videos.esup-portail.org/video/1353-avenirs-replay-webinaire-technique-karuta-kapc-135/)
+* [Vidéo atelier installation Karuta + KAPC+ 1.3.0](https://videos.esup-portail.org/video/1269-avenirs-replay-webinaire-technique-karuta-kapc-130/)
 
 ### 0. Pré-requis
 Vous devez disposer d'un serveur où installer les applicatifs + un SGBD (type mariadb) + un frontal (type apache/nginx/ha-proxy avec nom de domaine en https)
@@ -33,7 +39,7 @@ max_heap_table_size=2G
 ``` 
   Cela permet de corriger l'erreur `Error: 1114-HY000: The table 't_node_cache' is full ` et un freeze de l'interface durant quelques instants.
 
-5. Adresse DNS pour service karuta + configuration frontal (Apache/HAProxy/Nginx) et éventuellement avoir configuré le proxy du service. [cf exemple](https://github.com/avenirs-esr/karuta-deployer/blob/main/README.md#frontal-configuration)
+5. Adresse DNS pour service karuta + configuration frontal (Apache/HAProxy/Nginx) et éventuellement avoir configuré le proxy du service. [cf examples de configurations du frontal](#7-configuration-du-frontal)
 6. Configuration du serveur CAS afin d'autoriser le service (avec le nom DNS et + selon règles interne)
 7. Paramètres SMTP afin de configurer l'envoie de mails à partir de karuta
 
@@ -45,16 +51,27 @@ max_heap_table_size=2G
       * `git checkout -b v1.0.8 v1.0.8` # pour basculer sur une version précise (selon choix - il est recommandé de partir sur la dernière version)
    * vérification via ` git status`
 ### 2. Initialisation de la BDD
-   * `cd etc/database/`
-   * connexion `mysql -h 127.0.0.1 -u karutaTest -p karuta`
-   * `\. karuta-backend-func.sql`
-   * `\. karuta-backend.sql`
-   * `\. report-helper.sql`
-   * `show tables;` # pour vérifier la création de l'ensemble des tables
-   * Ajout des comptes admin
-    `INSERT INTO credential (login,is_admin,display_firstname,display_lastname,email,password) VALUES ('CAS_USER_ID', 1,'PRENOM', 'NOM', 'EMAIL', UNHEX(SHA1('MDP_A_CHANGER')));`
-   * `exit`
-   * `cd -`
+#### 1ère façon: En se connectant à la BDD
+```bash
+   cd etc/database/
+   mysql -h 127.0.0.1 -u karutaTest -p karuta # connexion à la BDD
+   \. karuta-backend-func.sql
+   \. karuta-backend.sql
+   \. report-helper.sql
+   show tables; # pour vérifier la création de l'ensemble des tables
+   # Ajout des comptes admin
+   INSERT INTO credential (login,is_admin,display_firstname,display_lastname,email,password) VALUES ('CAS_USER_ID', 1,'PRENOM', 'NOM', 'EMAIL', UNHEX(SHA1('MDP_A_CHANGER')));
+   exit
+   cd -
+  ```
+#### 2ème méthode: En exécutant uniquement des commandes shell 
+```bash
+    cd karuta-deployer/
+    mysql -h${sql.server.host} -u ${user} -p ${password} ${database} < etc/database/karuta-backend-func.sql
+    mysql -h${sql.server.host} -u ${user} -p ${password} ${database} < etc/database/karuta-backend.sql
+    mysql -h${sql.server.host} -u ${user} -p ${password} ${database} < etc/database/report-helper.sql
+
+```
 ### 3. Configuration des chemins de déploiement
    * `cp build.properties.sample build.properties`
    * éditer `build.properties` # spécifier les chemins de déploiement - par défaut déploiement dans un répertoire sous `/opt/${user}` appartenant à l'utilisateur en écriture
@@ -68,7 +85,7 @@ max_heap_table_size=2G
    * tuner la jvm via `etc/tomcat/bin/setenv.sh` cf préconisations du projet sur github
      * Variables d'environnement pour tomcat ainsi que pour set certains chemins de configuration pour Karuta
 
-      ```shell
+      ```bash
       CATALINA_HOME=/opt/${USER}/tomcat
       CATALINA_BASE=/opt/${USER}/tomcat
       CATALINA_TMPDIR=$CATALINA_BASE/temp
@@ -88,19 +105,18 @@ max_heap_table_size=2G
 ### 6. Paramétrage des applications karuta
    * éditer `etc/karuta/karuta-backend_config/configKaruta.properties`
 ```INI
-
-     * enable_password_reset=N # car configuration avec CAS uniquement sinon attention pb de sécurité
-     * activate_login=N # car configuration avec CAS uniquement sinon attention pb de sécurité
-     * mail_login=no-reply@univ.fr # adresse mail d'authentification sur le serveur smtp - sinon renseigner une adresse no-replyet commenter le paramètre suivant
-     * mail_sender=no-reply@univ.fr # adresse mail vue par les utilisateurs lors d'envoie de mails de notification par exemple - peut-être commenté si identique à mail_login
-     * smtp.server=smtp.univ.fr
-     * smtp.port=25  # port par défaut non sécurisé - sinon 585
-     * smtp.useauth=false # installation du smtp par défaut pour l'envoie de mail de façon non authentifiée
-     * smtp.starttls=false
-     * sys_email=admin.mail@univ.fr # adresse mail de l'administrateur applicatif
-     * error_log=error.log
-     * JDBC.external.resourceName=jdbc/karutaBackend # il est préférable d'utiliser un pool JNDI défini dans la configuration du tomcat - cela sécurise la plateforme et apporte la possibilité d'un monitoring en jmx
-     * casUrlValidation=https://mon.univ.fr/cas  # où casUrlsValidation pour un mapping avec plusieurs CAS mais nécessite le déploiement de plusieurs frontend - me contacter pour les détails de ce cas
+  enable_password_reset=N # car configuration avec CAS uniquement sinon attention pb de sécurité
+  activate_login=N # car configuration avec CAS uniquement sinon attention pb de sécurité
+  mail_login=no-reply@univ.fr # adresse mail d'authentification sur le serveur smtp - sinon renseigner une adresse no-replyet commenter le paramètre suivant
+  mail_sender=no-reply@univ.fr # adresse mail vue par les utilisateurs lors d'envoie de mails de notification par exemple - peut-être commenté si identique à mail_login
+  smtp.server=smtp.univ.fr
+  smtp.port=25  # port par défaut non sécurisé - sinon 585
+  smtp.useauth=false # installation du smtp par défaut pour l'envoie de mail de façon non authentifiée
+  smtp.starttls=false
+  sys_email=admin.mail@univ.fr # adresse mail de l'administrateur applicatif
+  error_log=error.log
+  JDBC.external.resourceName=jdbc/karutaBackend # il est préférable d'utiliser un pool JNDI défini dans la configuration du tomcat - cela sécurise la plateforme et apporte la possibilité d'un monitoring en jmx
+  casUrlValidation=https://mon.univ.fr/cas  # où casUrlsValidation pour un mapping avec plusieurs CAS mais nécessite le déploiement de plusieurs frontend - me contacter pour les détails de ce cas
 ```
    * éditer `etc/karuta-config/_init.js`
 ```js

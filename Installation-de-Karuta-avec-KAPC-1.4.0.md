@@ -5,15 +5,16 @@
     - [1ère façon: En se connectant à la BDD](#1ère-façon-en-se-connectant-à-la-bdd)
     - [2ème méthode: En exécutant uniquement des commandes shell](#2ème-méthode-en-exécutant-uniquement-des-commandes-shell)
   - [3. Configuration des chemins de déploiement](#3-configuration-des-chemins-de-déploiement)
-  - [4. Configuration des contextes applicatifs du tomcat](#4-configuration-des-contextes-applicatifs-du-tomcat)
-  - [5. Configuration complémentaire de tomcat](#5-configuration-complémentaire-de-tomcat)
-  - [6. Paramétrage des applications karuta](#6-paramétrage-des-applications-karuta)
-  - [7. Configuration du frontal](#7-configuration-du-frontal)
+  - [4. Configuration de tomcat](#4-configuration-de-tomcat)
+    - [Les contextes applicatifs](#les-contextes-applicatifs)
+    - [Configurations complémentaires](#configurations-complémentaires)
+  - [5. Paramétrage des applications karuta](#5-paramétrage-des-applications-karuta)
+  - [6. Configuration du frontal](#6-configuration-du-frontal)
     - [Apache](#apache)
     - [HAproxy](#haproxy)
     - [NGINX](#nginx)
-  - [8. Déploiement et lancement](#8-déploiement-et-lancement)
-  - [9. Import des ZIP (nécessaire et listés ci après) disponibles ici](#9-import-des-zip-nécessaire-et-listés-ci-après-disponibles-ici)
+  - [7. Déploiement et lancement](#7-déploiement-et-lancement)
+  - [8. Import des ZIPs](#8-import-des-zips)
 - [Installation des zips dans Karuta](#installation-des-zips-dans-karuta)
 
 ## Installation des services
@@ -77,11 +78,12 @@ max_heap_table_size=2G
    * éditer `build.properties` # spécifier les chemins de déploiement - par défaut déploiement dans un répertoire sous `/opt/${user}` appartenant à l'utilisateur en écriture
      * décommenter `project.home` pour spécifier le répertoire créé au préalable, où se trouveront les configs et des datas (de préférence un montage netapp pour faire du load-balancing) - peut-être géré par variable d'environnement
      * `karuta.appliNames` utile si on déploie plusieurs instances et des uri différentes de celle par défaut
-### 4. Configuration des contextes applicatifs du tomcat
+### 4. Configuration de tomcat
+#### Les contextes applicatifs
    * éditer `etc/tomcat/conf/server.xml`
      * configuration du pool JNDI BDD en décommentant la ressource et en configurant le user/mdp/url
      * ajouter les `context` nécessaires en fonction du `karuta.appliNames` # optionnel
-### 5. Configuration complémentaire de tomcat
+#### Configurations complémentaires
    * éditer `etc/tomcat/conf/tomcat-users.xml` pour changer le mdp du user manager
    * tuner la jvm via `etc/tomcat/bin/setenv.sh` cf préconisations du projet sur github
      * Variables d'environnement pour tomcat ainsi que pour set certains chemins de configuration pour Karuta
@@ -103,7 +105,7 @@ max_heap_table_size=2G
 
       ```
    * Une fois le tomcat start vérifier la commande via `jps` (pour récupérer le process id) et faire un `cat /proc/${PID}/cmdline`
-### 6. Paramétrage des applications karuta
+### 5. Paramétrage des applications karuta
    * éditer `etc/karuta/karuta-backend_config/configKaruta.properties`
 ```INI
   enable_password_reset=N # car configuration avec CAS uniquement sinon attention pb de sécurité
@@ -124,7 +126,7 @@ max_heap_table_size=2G
 var cas_url = "https://mon.univ.fr/cas";
 ```
 
-### 7. Configuration du frontal
+### 6. Configuration du frontal
 Examples de configuration avec différents types de frontaux:
 
 #### Apache
@@ -213,7 +215,7 @@ server {
 }
 ```
 
-### 8. Déploiement et lancement
+### 7. Déploiement et lancement
 
    * `./gradlew tomcatInstall` install le tomcat et fait appel à la tâche `tomcatConfig` pour déployer les dossiers `etc/karuta/karuta-backend_config/` et `etc/karuta/karuta-fileserver_config/`
    * `./gradlew tomcatDeploy --refresh-dependencies`
@@ -231,7 +233,9 @@ server {
    
    **Note: `./gradlew tomcatStart` est optionnel mais utile pour un premier test de lancement, on peut très bien gérer via un service systemd ou en faisant appel au `startup.sh` du tomcat.**
    
-### 9. Import des ZIP (nécessaire et listés ci après) [disponibles ici](https://github.com/EsupPortail/karuta-deployer/tree/main/etc/model)
+### 8. Import des ZIPs
+[Les ZIPs sont disponibles ici](https://github.com/avenirs-esr/karuta-deployer/tree/main/etc/model)
+
    1. Importer le zip "1-karuta-XXXXX"
    2. Importer le zip "2-karuta-configuration-kapc-XXXXX"
    3. Importer le zip "3-kapc-XXXXX"

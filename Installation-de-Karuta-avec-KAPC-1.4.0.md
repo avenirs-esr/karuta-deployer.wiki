@@ -1,6 +1,19 @@
+- [Installation des services](#installation-des-services)
+  - [0. Pré-requis](#0-pré-requis)
+  - [1. Récupération des sources](#1-récupération-des-sources)
+  - [2. Initialisation de la BDD](#2-initialisation-de-la-bdd)
+  - [3. Configuration des chemins de déploiement](#3-configuration-des-chemins-de-déploiement)
+  - [4. Configuration des contextes applicatifs, dans `etc/tomcat/conf/server.xml`](#4-configuration-des-contextes-applicatifs-dans-etctomcatconfserverxml)
+  - [5. Configuration complémentaire de tomcat](#5-configuration-complémentaire-de-tomcat)
+  - [6. Paramétrage des applications karuta](#6-paramétrage-des-applications-karuta)
+  - [7. Configuration du frontal](#7-configuration-du-frontal)
+  - [8. Déploiement et lancement](#8-déploiement-et-lancement)
+  - [9. Import des ZIP (nécessaire et listés ci après) disponibles ici](#9-import-des-zip-nécessaire-et-listés-ci-après-disponibles-ici)
+- [Installation des zips dans Karuta](#installation-des-zips-dans-karuta)
+
 ## Installation des services
 
-### Pré-requis
+### 0. Pré-requis
 Vous devez disposer d'un serveur où installer les applicatifs + un SGBD (type mariadb) + un frontal (type apache/nginx/ha-proxy avec nom de domaine en https)
 
 1. Accès à un serveur Linux où installer Karuta
@@ -21,16 +34,14 @@ max_heap_table_size=2G
 6. Configuration du serveur CAS afin d'autoriser le service (avec le nom DNS et + selon règles interne)
 7. Paramètres SMTP afin de configurer l'envoie de mails à partir de karuta
 
-### Déroulé
-
-1. Récupération des sources
+### 1. Récupération des sources
    * `git clone https://github.com/avenirs-esr/karuta-deployer.git`
    * `cd karuta-deployer`
    * se baser sur une / la dernière version ou rester sur la branche main. **exemple**: 
       * `git tag -l` # pour lister les version
       * `git checkout -b v1.0.8 v1.0.8` # pour basculer sur une version précise (selon choix - il est recommandé de partir sur la dernière version)
    * vérification via ` git status`
-1. Initialisation de la BDD
+### 2. Initialisation de la BDD
    * `cd etc/database/`
    * connexion `mysql -h 127.0.0.1 -u karutaTest -p karuta`
    * `\. karuta-backend-func.sql`
@@ -41,15 +52,15 @@ max_heap_table_size=2G
     `INSERT INTO credential (login,is_admin,display_firstname,display_lastname,email,password) VALUES ('CAS_USER_ID', 1,'PRENOM', 'NOM', 'EMAIL', UNHEX(SHA1('MDP_A_CHANGER')));`
    * `exit`
    * `cd -`
-1. Configuration des chemins de déploiement
+### 3. Configuration des chemins de déploiement
    * `cp build.properties.sample build.properties`
    * éditer `build.properties` # spécifier les chemins de déploiement - par défaut déploiement dans un répertoire sous `/opt/${user}` appartenant à l'utilisateur en écriture
      * décommenter `project.home` pour spécifier le répertoire créé au préalable, où se trouveront les configs et des datas (de préférence un montage netapp pour faire du load-balancing) - peut-être géré par variable d'environnement
      * `karuta.appliNames` utile si on déploie plusieurs instances et des uri différentes de celle par défaut
-1. Configuration des contextes applicatifs, dans `etc/tomcat/conf/server.xml`
+### 4. Configuration des contextes applicatifs, dans `etc/tomcat/conf/server.xml`
    * configuration du pool JNDI BDD en décommentant la ressource et en configurant le user/mdp/url
    * ajouter les `context` nécessaires en fonction du `karuta.appliNames` # optionnel
-1. Configuration complémentaire de tomcat
+### 5. Configuration complémentaire de tomcat
    * éditer `etc/tomcat/conf/tomcat-users.xml` pour changer le mdp du user manager
    * tuner la jvm via `etc/tomcat/bin/setenv.sh` cf préconisations du projet sur github
      * Variables d'environnement pour tomcat ainsi que pour set certains chemins de configuration pour Karuta
@@ -71,7 +82,7 @@ max_heap_table_size=2G
 
       ```
    * Une fois le tomcat start vérifier la commande via `jps` (pour récupérer le process id) et faire un `cat /proc/${PID}/cmdline`
-1. Paramétrage des applications karuta
+### 6. Paramétrage des applications karuta
    * éditer `etc/karuta/karuta-backend_config/configKaruta.properties`
    ```INI
      * enable_password_reset=N # car configuration avec CAS uniquement sinon attention pb de sécurité
@@ -89,9 +100,9 @@ max_heap_table_size=2G
      ```
    * éditer `etc/karuta-config/_init.js`
      * var cas_url = "https://mon.univ.fr/cas";
-1. Configuration du frontal
+### 7. Configuration du frontal
    * cf cas exemple dans le [README.md](https://github.com/avenirs-esr/karuta-deployer/blob/main/README.md#reverse-proxy-configuration)
-1. Déploiement et lancement
+### 8. Déploiement et lancement
    * `./gradlew tomcatInstall` install le tomcat et fait appel à la tâche `tomcatConfig` pour déployer les dossiers `etc/karuta/karuta-backend_config/` et `etc/karuta/karuta-fileserver_config/`
    * `./gradlew tomcatDeploy --refresh-dependencies`
    * `./gradlew deployKarutaConfig`
@@ -108,7 +119,7 @@ max_heap_table_size=2G
    
    **Note: `./gradlew tomcatStart` est optionnel mais utile pour un premier test de lancement, on peut très bien gérer via un service systemd ou en faisant appel au `startup.sh` du tomcat.**
    
-1. Import des ZIP (nécessaire et listés ci après) [disponibles ici](https://github.com/EsupPortail/karuta-deployer/tree/main/etc/model)
+### 9. Import des ZIP (nécessaire et listés ci après) [disponibles ici](https://github.com/EsupPortail/karuta-deployer/tree/main/etc/model)
    1. Importer le zip "1-karuta-XXXXX"
    2. Importer le zip "2-karuta-configuration-kapc-XXXXX"
    3. Importer le zip "3-kapc-XXXXX"
@@ -116,7 +127,7 @@ max_heap_table_size=2G
    5. Importer le zip "5-referentiels-competences-BUT-kapc-XXXXX.zip" en prenant soin de suivre les recommandations (attention selon votre fonctionnement en option) 
    6. Puis respecter la marche à suivre dans « Formulaire KAPC+ » ou bien «QUICKSTART»
 
-**SURTOUT NE PAS IMPORTER LES AUTRES FICHIERS FAIT POUR LES MIGRATIONS UNIQUEMENT**
+**SURTOUT NE PAS IMPORTER LES AUTRES FICHIERS À UTILISER UNIQUEMENT POUR LES MIGRATIONS**
 
 ## Installation des zips dans Karuta
 

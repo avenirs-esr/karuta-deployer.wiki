@@ -3,7 +3,7 @@ Wiki du karuta-deployer
 ### Documentations
 * [Installation 1.4.0](Installation-de-Karuta-avec-KAPC-1.4.0)
   * [Installation Optionnelle exports PDF de pages](Installation-exports-pdf)
-* [Migration v1.3.5 -> 1.4.0](Migration-de-KAPC-1.3.5-vers-1.4.0)
+* [Migration 1.3.5 -> 1.4.0](Migration-de-KAPC-1.3.5-vers-1.4.0)
 
 ### Anciennes versions
 * [Installation 1.3.5](Installation-de-Karuta-avec-KAPC-1.3.5)

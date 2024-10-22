@@ -117,18 +117,15 @@ En complément d'informations :
 
 1- Mise à jour karuta-backend + frontend + fileserver
 
-2 - Importer/remplacer dans le portfolio karuta-configuration.configuration-tech les fichiers JS et CSS fournis avec KAPC 1.3 (le plus simple il faudra par contre refaire vos modifications de design). Pour les établissements qui souhaitent garder leurs fichiers suivre cette procédure :
-
+2 - Importer/remplacer dans le portfolio karuta-configuration.configuration-tech les fichiers JS et CSS fournis avec KAPC 1.3 (le plus simple il faudra par contre refaire vos modifications de design). Pour les établissements qui souhaitent garder leurs fichiers suivre cette procédure : 
 2.1. Page Instructions CSS et fichiers CSS
 Remplacer le fichier kapc 1-2.css par le fichier kapc1-3.css (je viens de le déposer sur notre plateforme d'échange de documents).
-
 2.2. Page Fichiers Javascript
-Remplacer le fichier fonctions kapc 1-2.js par  kapc1.3.js puis à l'aide du bouton Ajouter un fichier JS dans le coin supérieur droit de la page ajouter les fichiers suivants : 
+Remplacer le fichier fonctions kapc 1-2.js par  kapc1.3.js puis à l'aide du bouton Ajouter un fichier JS dans le coin supérieur droit de la page ajouter les fichiers suivants :
 variable_report.js 
-variables_batch.js 
+variables_batch.js  
 variables globales kapc 1-3.js et 
 import-export.js (tous sur notre plateforme d'échange de documents - le dernier est optionnel).
-
 2.3. Page Variables globales
 Tout supprimer : supprimer les sous-sections 
 Variables pour les menus des scripts de batchs
@@ -139,7 +136,8 @@ Variables globales du projet KAPC (toutes ces variables sont maintenant dans de
 
 4. Remplacer les référentiels de compétences 1.2 avec ceux 1.3
 
-5. Supprimer les portfolios enseignants (le plus rapide supprimer le dossier « portfolio enseignants », attention cela risque d’être long selon le nombre de portfolio présents) et les recréer avec la procédure normale de KAPC 1.3 
+5. Supprimer les portfolios enseignants (le plus rapide supprimer le dossier « portfolio enseignants », attention cela risque d’être long selon le nombre
+de portfolio présents) et les recréer avec la procédure normale de KAPC 1.3 
 
 6. Utiliser le batch « FORMULAIRE mise à jour répertoires de SAés » pour mettre à jour les répertoires de SAés
 

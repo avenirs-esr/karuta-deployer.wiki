@@ -116,7 +116,7 @@ max_heap_table_size=2G
    4. Importer le zip "4-referentiels-competences-BUT-kapc-1.3-XXXXX.zip" en prenant soin de suivre les recommandations (attention selon votre fonctionnement en option) 
    5. Puis respecter la marche à suivre dans « Formulaire KAPC+
 
-**En complément d'information : **
+## Migration 1.3 vers 1.3.5
 
 -	Faire toutes les étapes mêmes les 4a… du module de migration (sauf l’étape 3 si vous avez déjà les référentiels de compétences de la 1.3)
 -	Arrivé en 1.3.5 ne pas oublier de reconfigurer les proxys dans les modèles de portfolios étudiants et enseignants

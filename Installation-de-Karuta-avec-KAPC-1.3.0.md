@@ -102,7 +102,7 @@ max_heap_table_size=2G
    
    **Note: `./gradlew tomcatStart` est optionnel mais utile pour un premier test de lancement, on peut très bien gérer via un service systemd ou en faisant appel au `startup.sh` du tomcat.**
    
-## Installation des zips
+## Installation des zips dans Karuta
 1. Import des ZIP (nécessaire) [disponibles ici](https://github.com/EsupPortail/karuta-deployer/tree/main/etc/model)
    1. Importer le zip "1-karuta-${date}"
    2. Importer le zip "2-karuta-configuration-${date}"

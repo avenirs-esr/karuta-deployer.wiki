@@ -111,7 +111,7 @@ max_heap_table_size=2G
    4. Importer le zip "4-referentiels-competences-BUT-kapc-1.3-${date}.zip" en prenant soin de suivre les recommandations (attention selon votre fonctionnement en option) 
    5. **Puis respecter la marche à suivre dans « Formulaire KAPC+ »**
 
-**En complément d'informations : **
+## Migration 1.2 vers 1.3
 
 0-  ATTENTION, toutes les SAés dans les portfolios étudiants seront soumises et ne pourront plus être utilisées. Il est conseillé d’attendre la fin d’une session d’évaluation (fin de trimestre/fin d’année par exemple) pour faire le passage de la 1.2 à la 1.3
 

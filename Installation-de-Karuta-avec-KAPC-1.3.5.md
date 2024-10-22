@@ -107,9 +107,26 @@ max_heap_table_size=2G
    
    **Note: `./gradlew tomcatStart` est optionnel mais utile pour un premier test de lancement, on peut très bien gérer via un service systemd ou en faisant appel au `startup.sh` du tomcat.**
    
+## Installation des zips dans Karuta
+
 1. Import des ZIP (nécessaire) [disponibles ici](https://github.com/EsupPortail/karuta-deployer/tree/main/etc/model)
    1. Importer le zip "1-karuta-XXXXX"
    2. Importer le zip "2-karuta-configuration-kapc-XXXXX"
    3. Importer le zip "3-kapc-XXXXX"
    4. Importer le zip "4-referentiels-competences-BUT-kapc-1.3-XXXXX.zip" en prenant soin de suivre les recommandations (attention selon votre fonctionnement en option) 
-   5. Puis respecter la marche à suivre dans « Formulaire KAPC+ » ou bien «QUICKSTART»
+   5. Puis respecter la marche à suivre dans « Formulaire KAPC+
+
+**En complément d'information : **
+
+-	Faire toutes les étapes mêmes les 4a… du module de migration (sauf l’étape 3 si vous avez déjà les référentiels de compétences de la 1.3)
+-	Arrivé en 1.3.5 ne pas oublier de reconfigurer les proxys dans les modèles de portfolios étudiants et enseignants
+-	Rappel les personnalisations des modèles étudiants et enseignants comme la modifications des questions du recul réflexif personnalisées par les enseignants concernant les SAés et stages sont à réécrire car elles sont remises à zéro avec la migration lors de l’étape 4 et 5.
+
+**Facultatif**
+-	Passer les batchs de soumissions qui se trouvent dans le portfolio « FORMULAIRE KAPC+ » puis rubrique étudiante. Attention en passant ce batch toutes les actions seront soumises et les demandes d’évaluations et de feedbacks (sauf les demandes de feedbacks pour les compétences) vont disparaître des portfolios enseignant !
+En complément vous pouvez aussi vider la table des vecteurs pour s’assurer que l’ensemble des demandes de feedbacks et d’évaluations disparaissent des tableaux de bords des enseignants : 
+
+![Picture (6)](https://github.com/user-attachments/assets/d27b27f8-7cbb-44fe-b543-a683fcc439b0)
+
+Info : L’exécution des batchs de 4 à 5 est rapide (3-4 min d’attente), l’exécution de l’étape 6 peut attendre 1 à 2h selon le nombre de portfolios étudiants.
+

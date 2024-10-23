@@ -113,6 +113,12 @@ max_heap_table_size=2G
 
 ## Migration 1.2 vers 1.3
 
+En haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip xxx: 
+
+![Picture](https://github.com/user-attachments/assets/1dfa779f-23c8-470f-8411-848330606f05)
+
+Il faudra ensuite suivre l'ensemble des étapes du module de migration.
+
 0-  ATTENTION, toutes les SAés dans les portfolios étudiants seront soumises et ne pourront plus être utilisées. Il est conseillé d’attendre la fin d’une session d’évaluation (fin de trimestre/fin d’année par exemple) pour faire le passage de la 1.2 à la 1.3
 
 1- Mise à jour karuta-backend + frontend + fileserver

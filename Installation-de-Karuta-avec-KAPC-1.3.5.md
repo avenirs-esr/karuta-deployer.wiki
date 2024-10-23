@@ -118,6 +118,12 @@ max_heap_table_size=2G
 
 ## Migration 1.3 vers 1.3.5
 
+En haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip xxx: 
+
+![Picture](https://github.com/user-attachments/assets/1dfa779f-23c8-470f-8411-848330606f05)
+
+Il faudra ensuite suivre l'ensemble des étapes du module de migration.
+
 -	Faire toutes les étapes mêmes les 4a… du module de migration (sauf l’étape 3 si vous avez déjà les référentiels de compétences de la 1.3)
 -	Arrivé en 1.3.5 ne pas oublier de reconfigurer les proxys dans les modèles de portfolios étudiants et enseignants
 -	Rappel les personnalisations des modèles étudiants et enseignants comme la modifications des questions du recul réflexif personnalisées par les enseignants concernant les SAés et stages sont à réécrire car elles sont remises à zéro avec la migration lors de l’étape 4 et 5.

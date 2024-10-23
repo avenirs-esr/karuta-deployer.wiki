@@ -14,7 +14,7 @@ max_heap_table_size=2G
 ``` 
   Cela permet de corriger l'erreur `Error: 1114-HY000: The table 't_node_cache' is full ` et un freeze de l'interface durant quelques instants.
 
-5. Adresse DNS pour service karuta + configuration frontal (Apache/HAProxy/Nginx) et éventuellement avoir configuré le proxy du service. [cf exemple](https://github.com/EsupPortail/karuta-deployer/blob/main/README.md#frontal-configuration)
+5. Adresse DNS pour service karuta + configuration frontal (Apache/HAProxy/Nginx) et éventuellement avoir configuré le proxy du service. [cf exemple]((#Configuration-du-frontal))
 6. Configuration du serveur CAS afin d'autoriser le service (avec le nom DNS et + selon règles interne)
 7. Paramètres SMTP afin de configurer l'envoie de mails à partir de karuta
 
@@ -190,7 +190,7 @@ server {
    
 ## Installation des zips dans Karuta
 
-1. Import des ZIP (nécessaire) [disponibles ici](https://github.com/EsupPortail/karuta-deployer/tree/main/etc/model)
+1. Import des ZIP (nécessaire) [disponibles ici](https://github.com/avenirs-esr/karuta-deployer/tree/v1.0.2/etc/model)
    1. Importer le zip "1-karuta-${date}"
    2. Importer le zip "2-karuta-configuration-${date}"
    3. Importer le zip "3-kapc-${date}"

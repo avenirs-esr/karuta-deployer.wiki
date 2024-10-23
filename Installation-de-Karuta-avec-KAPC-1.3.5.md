@@ -211,7 +211,7 @@ server {
 
 ## Migration 1.3 vers 1.3.5
 
-Télécharger le zip "module-passage-1-3-a-1-3-5.zip" (lien pour trouver les zips juste au dessus).
+Télécharger le zip "module-passage-1-3-a-1-3-5.zip" (lien pour télécharger le zip juste au dessus dans "disponible ici").
 
 En haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip :  
 

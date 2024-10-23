@@ -86,6 +86,35 @@ max_heap_table_size=2G
 1. Configuration du frontal
    Examples de configuration avec différents types de frontaux:
 
+1. Déploiement et lancement
+   * `./gradlew tomcatInstall` install le tomcat et fait appel à la tâche `tomcatConfig` pour déployer les dossiers `etc/karuta/karuta-backend_config/` et `etc/karuta/karuta-fileserver_config/`
+   * `./gradlew tomcatDeploy --refresh-dependencies`
+   * `./gradlew deployKarutaConfig`
+   * `./gradlew tomcatStart`
+     * ajout l'argument `-Pwith-jpda` pour activer le débug distant en exportant éventuellement la variable d'environnement `JPDA_ADDRESS=${IP}:${PORT}`
+     * pour arrêter le service`./gradlew tomcatStop`
+     * Une fois démarrer
+       * Vérifier les logs `tail -f /opt/${USER}/tomcat/logs/backend.log`
+       * Puis aller sur https://mon-univ.fr/karuta
+       
+   **Astuce: `./gradlew tomcatConfig` peut être utile pour redéployer les dossiers `etc/karuta/karuta-backend_config/` et `etc/karuta/karuta-fileserver_config/` si des changements de paramètres ont eu lieu après la commande du `tomcatInstall`**
+   
+   **Astuce: il est possible de customiser les logs en recopiant le fichier `logback.xml` des sources déployées sous `overlays/karuta-backend/src/main/resources/` puis l'adapter.**
+   
+   **Note: `./gradlew tomcatStart` est optionnel mais utile pour un premier test de lancement, on peut très bien gérer via un service systemd ou en faisant appel au `startup.sh` du tomcat.**
+   
+## Installation des zips dans Karuta
+
+1. Import des ZIP (nécessaire) [disponibles ici](https://github.com/avenirs-esr/karuta-deployer/tree/v1.0.2/etc/model)
+   1. Importer le zip "1-karuta-${date}"
+   2. Importer le zip "2-karuta-configuration-${date}"
+   3. Importer le zip "3-kapc-${date}"
+   4. Importer le zip "4-referentiels-competences-BUT-kapc-1.3-${date}.zip" en prenant soin de suivre les recommandations (attention selon votre fonctionnement en option) 
+   5. **Puis respecter la marche à suivre dans « Formulaire KAPC+ »**
+
+### Configuration du frontal
+Exemples de configuration des principaux services servant de frontaux.
+
 #### Apache
 
 ```apache
@@ -171,31 +200,7 @@ server {
   
 }
 ```
-1. Déploiement et lancement
-   * `./gradlew tomcatInstall` install le tomcat et fait appel à la tâche `tomcatConfig` pour déployer les dossiers `etc/karuta/karuta-backend_config/` et `etc/karuta/karuta-fileserver_config/`
-   * `./gradlew tomcatDeploy --refresh-dependencies`
-   * `./gradlew deployKarutaConfig`
-   * `./gradlew tomcatStart`
-     * ajout l'argument `-Pwith-jpda` pour activer le débug distant en exportant éventuellement la variable d'environnement `JPDA_ADDRESS=${IP}:${PORT}`
-     * pour arrêter le service`./gradlew tomcatStop`
-     * Une fois démarrer
-       * Vérifier les logs `tail -f /opt/${USER}/tomcat/logs/backend.log`
-       * Puis aller sur https://mon-univ.fr/karuta
-       
-   **Astuce: `./gradlew tomcatConfig` peut être utile pour redéployer les dossiers `etc/karuta/karuta-backend_config/` et `etc/karuta/karuta-fileserver_config/` si des changements de paramètres ont eu lieu après la commande du `tomcatInstall`**
-   
-   **Astuce: il est possible de customiser les logs en recopiant le fichier `logback.xml` des sources déployées sous `overlays/karuta-backend/src/main/resources/` puis l'adapter.**
-   
-   **Note: `./gradlew tomcatStart` est optionnel mais utile pour un premier test de lancement, on peut très bien gérer via un service systemd ou en faisant appel au `startup.sh` du tomcat.**
-   
-## Installation des zips dans Karuta
 
-1. Import des ZIP (nécessaire) [disponibles ici](https://github.com/avenirs-esr/karuta-deployer/tree/v1.0.2/etc/model)
-   1. Importer le zip "1-karuta-${date}"
-   2. Importer le zip "2-karuta-configuration-${date}"
-   3. Importer le zip "3-kapc-${date}"
-   4. Importer le zip "4-referentiels-competences-BUT-kapc-1.3-${date}.zip" en prenant soin de suivre les recommandations (attention selon votre fonctionnement en option) 
-   5. **Puis respecter la marche à suivre dans « Formulaire KAPC+ »**
 
 ## Migration 1.2 vers 1.3
 

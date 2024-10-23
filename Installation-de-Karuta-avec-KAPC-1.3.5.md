@@ -211,7 +211,7 @@ server {
 
 ## Migration 1.3 vers 1.3.5
 
-Télécharger le zip [module-passage-1-2-a-1-3.zip](https://github.com/avenirs-esr/karuta-deployer/blob/v1.0.6/etc/model/module-passage-1-2-a-1-3.zip)
+Télécharger le zip [module-passage-1-3-a-1-3-5.zip](https://github.com/avenirs-esr/karuta-deployer/blob/v1.0.6/etc/model/module-passage-1-3-a-1-3-5.zip)
 
 En haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip :  
 

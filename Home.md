@@ -7,6 +7,8 @@ Wiki du karuta-deployer
 
 ### Anciennes versions
 * [Installation KARUTA avec KAPC+ 1.3.5](Installation-de-Karuta-avec-KAPC-1.3.5)
+  * [Migration KARUTA avec KAPC+ 1.3.0 -> 1.3.5](Installation-de-Karuta-avec-KAPC-1.3.5#migration-13-vers-135
 * [Installation KARUTA avec KAPC+ 1.3.0](Installation-de-Karuta-avec-KAPC-1.3.0)
+  * [Migration KARUTA avec KAPC+ 1.2 -> 1.3.0](Installation-de-Karuta-avec-KAPC-1.3.0#migration-12-vers-13
 
 **Pour les migrations il est important de noter qu'il n'est pas possible de migrer par saut de version, il faut donc absolument passer toutes les migrations intermédiaires**

@@ -179,6 +179,7 @@ server {
    * éditer `etc/karuta-config/_init.js`
      * var cas_url = "https://mon.univ.fr/cas";
 1. Configuration du frontal
+
    [Examples de configuration avec différents types de frontaux](#Configuration-du-frontal)
 
 

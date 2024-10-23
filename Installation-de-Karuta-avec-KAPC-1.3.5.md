@@ -89,7 +89,93 @@ max_heap_table_size=2G
    * éditer `etc/karuta-config/_init.js`
      * var cas_url = "https://mon.univ.fr/cas";
 1. Configuration du frontal
-   * cf cas exemple dans le [README.md](https://github.com/avenirs-esr/karuta-deployer/blob/main/README.md#reverse-proxy-configuration)
+   Examples de configuration avec différents types de frontaux:
+
+#### Apache
+
+```apache
+<VirtualHost *:443>
+    ...
+    # SSL stuff
+    ...
+    # required arguments for proxying app
+    RequestHeader set X-Forwarded-Proto "https"
+    RequestHeader set X-Forwarded-Port "443"
+    ProxyPreserveHost On
+
+    ProxyPass /karuta/ http://an_ip:8080/karuta/
+    ProxyPass /karuta-backend http://an_ip:8080/karuta-backend
+    ProxyPass /karuta-config http://an_ip:8080/karuta-config
+    # not needed expect for redirecting from inside
+    #ProxyPassReverse / http://an_ip:8080/
+</VirtualHost>
+```
+
+#### HAproxy
+
+```
+frontend https-in
+  bind PUBLIC_IP ssl .....
+
+...
+  acl acl_uri_karuta path -i /karuta
+  acl acl_uri_karuta path_beg -i /karuta/ /karuta-backend/ /karuta-config/
+...
+  use_backend bk_karuta if acl_uri_karuta
+
+
+
+backend bk_karuta
+
+    option forwardfor
+
+    redirect scheme https code 301 if !{ ssl_fc }
+
+    http-request set-header X-Forwarded-Proto https if { ssl_fc }
+    http-request set-header X-Forwarded-Port %[dst_port]
+
+    server karuta AN_IP:8080
+```
+
+#### NGINX
+
+```
+server {
+   server_name URL_KARUTA;
+   listen 443 ssl;
+   listen [::]:443 ssl;
+
+    ...
+   # SSL stuff and other things
+    ...
+
+   # etc...  
+
+   #
+   #Proxy headers
+   proxy_set_header Host $http_host;
+   proxy_set_header X-Real-IP $remote_addr;
+   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+   proxy_set_header X-Forwarded-Proto $scheme;
+   proxy_pass_header Content-type;
+
+   #
+   # Le proxy
+   #
+   location /karuta {
+   proxy_pass http://IP_VM:8080/karuta/;
+   }
+   location /karuta-backend {
+   proxy_pass http://IP_VM:8080/karuta-backend;
+   }
+   location /karuta-config {
+   proxy_pass http://IP_VM:8080/karuta-config;
+   }
+
+   ... etc ...
+  
+}
+```
 1. Déploiement et lancement
    * `./gradlew tomcatInstall` install le tomcat et fait appel à la tâche `tomcatConfig` pour déployer les dossiers `etc/karuta/karuta-backend_config/` et `etc/karuta/karuta-fileserver_config/`
    * `./gradlew tomcatDeploy --refresh-dependencies`

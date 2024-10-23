@@ -204,7 +204,7 @@ server {
 
 ## Migration 1.2 vers 1.3
 
-Télécharger le zip "module-passage-1-2-a-1-3.zip" (lien pour télécharger le zip juste au dessus).
+Télécharger le zip "module-passage-1-2-a-1-3.zip" (lien pour télécharger le zip juste au dessus dans "disponible ici").
 
 En haut à gauche cliquer sur « Importer un modèle ou dossier .zip » et sélectionner le zip : 
 

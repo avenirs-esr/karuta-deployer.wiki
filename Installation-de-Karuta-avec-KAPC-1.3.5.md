@@ -209,6 +209,8 @@ server {
    4. Importer le zip "4-referentiels-competences-BUT-kapc-1.3-XXXXX.zip" en prenant soin de suivre les recommandations (attention selon votre fonctionnement en option) 
    5. Puis respecter la marche à suivre dans « Formulaire KAPC+
 
+Vous pourrez suivre la vidéo d'installation pour la 1.3.5 disponible ici : https://videos.esup-portail.org/video/1204-avenirs-tuto-installation-zip-kapc/
+
 ## Migration 1.3 vers 1.3.5
 
 Télécharger le zip "module-passage-1-3-a-1-3-5.zip" (lien pour télécharger le zip juste au dessus dans "disponible ici").

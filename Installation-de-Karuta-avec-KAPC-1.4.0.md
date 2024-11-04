@@ -4,6 +4,7 @@
   - [2. Initialisation de la BDD](#2-initialisation-de-la-bdd)
     - [1ère façon: En se connectant à la BDD](#1ère-façon-en-se-connectant-à-la-bdd)
     - [2ème méthode: En exécutant uniquement des commandes shell](#2ème-méthode-en-exécutant-uniquement-des-commandes-shell)
+    - [Ajout des comptes admin](#ajout-des-comptes-admin)
   - [3. Configuration des chemins de déploiement](#3-configuration-des-chemins-de-déploiement)
   - [4. Configuration de tomcat](#4-configuration-de-tomcat)
     - [Les contextes applicatifs](#les-contextes-applicatifs)

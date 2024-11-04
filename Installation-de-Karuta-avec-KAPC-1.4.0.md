@@ -60,8 +60,6 @@ max_heap_table_size=2G
    \. karuta-backend.sql
    \. report-helper.sql
    show tables; # pour vérifier la création de l'ensemble des tables
-   # Ajout des comptes admin
-   INSERT INTO credential (login,is_admin,display_firstname,display_lastname,email,password) VALUES ('CAS_USER_ID', 1,'PRENOM', 'NOM', 'EMAIL', UNHEX(SHA1('MDP_A_CHANGER')));
    exit
    cd -
   ```
@@ -73,6 +71,11 @@ max_heap_table_size=2G
     mysql -h${sql.server.host} -u ${user} -p ${password} ${database} < etc/database/report-helper.sql
 
 ```
+#### Ajout des comptes admin
+
+```sql
+# Ajout des comptes admin
+   INSERT INTO credential (login,is_admin,display_firstname,display_lastname,email,password) VALUES ('CAS_USER_ID', 1,'PRENOM', 'NOM', 'EMAIL', UNHEX(SHA1('MDP_A_CHANGER')));
 ### 3. Configuration des chemins de déploiement
    * `cp build.properties.sample build.properties`
    * éditer `build.properties` # spécifier les chemins de déploiement - par défaut déploiement dans un répertoire sous `/opt/${user}` appartenant à l'utilisateur en écriture

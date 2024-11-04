@@ -40,7 +40,7 @@ max_heap_table_size=2G
 ``` 
   Cela permet de corriger l'erreur `Error: 1114-HY000: The table 't_node_cache' is full ` et un freeze de l'interface durant quelques instants.
 
-5. Adresse DNS pour service karuta + configuration frontal (Apache/HAProxy/Nginx) et éventuellement avoir configuré le proxy du service. [cf examples de configurations du frontal](#7-configuration-du-frontal)
+5. Adresse DNS pour service karuta + configuration frontal (Apache/HAProxy/Nginx) et éventuellement avoir configuré le proxy du service. [cf examples de configurations du frontal](#6-configuration-du-frontal)
 6. Configuration du serveur CAS afin d'autoriser le service (avec le nom DNS et + selon règles interne)
 7. Paramètres SMTP afin de configurer l'envoie de mails à partir de karuta
 

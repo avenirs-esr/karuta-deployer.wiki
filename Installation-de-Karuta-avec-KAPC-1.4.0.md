@@ -73,6 +73,7 @@ max_heap_table_size=2G
 
 ```
 #### Ajout des comptes admin
+Attention, il n'y a pas de gestion multi-profils, donc les admin ne peuvent pas avoir de compte enseignant, il faut donc dissocier les comptes si cela devait être le cas. Il est préférable qu'aucun enseignant ne soit admin, cette fonction doit plutôt être supportée par un ingénieur pédagogique ou une personne technique, de part la gestion et la manipulation des csv contenant des données à caractère personnel pour gérer les comptes.
 
 ```sql
 # Ajout des comptes admin

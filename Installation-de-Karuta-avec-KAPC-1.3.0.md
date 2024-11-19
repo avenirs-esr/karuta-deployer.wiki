@@ -1,4 +1,6 @@
 ## Installation des services
+[Replay Webinaire Technique Installation Karuta + KAPC+1.3.0](https://videos.esup-portail.org/video/1269-avenirs-replay-webinaire-technique-karuta-kapc-130/)
+
 ### Pré-requis:
 1. Accès à un serveur Linux où installer Karuta
 2. paquet git et java 8 installé [temurin-8-jdk](https://blog.adoptium.net/2021/12/eclipse-temurin-linux-installers-available/)

@@ -1,5 +1,7 @@
 ## Installation des services
 
+[Replay Webinaire Technique Installation Karuta + KAPC+1.3.5](https://videos.esup-portail.org/video/1353-avenirs-replay-webinaire-technique-karuta-kapc-135/)
+
 ### Pré-requis:
 
 1. Accès à un serveur Linux où installer Karuta

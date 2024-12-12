@@ -55,4 +55,6 @@ Pour injecter les fichiers vous devez importer `print.js` dans `KARUTA-Configura
 10-	Aller dans la partie « Fichiers Javascript » et répéter les étapes précédentes pour intégrer cette fois-ci le fichier JS. Voici ce que vous devez obtenir (le nom de la ligne a aussi été modifié) : 
 ![image](https://github.com/user-attachments/assets/d3a1e04c-5aca-4441-b8b0-b3425fa5747c)
 
+L'export PDF est maintenant disponible dans les portfolios APC étudiant. Exemple ici de l'export en PDF de la section "Mes traces" :  
+![image](https://github.com/user-attachments/assets/81c79430-273a-43f8-8a96-98c279280dfb)
 

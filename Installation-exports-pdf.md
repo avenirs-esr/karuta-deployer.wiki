@@ -37,7 +37,7 @@ Pour injecter les fichiers vous devez importer `print.js` dans `KARUTA-Configura
 4-	Aller dans « Instructions CSS et fichiers CSS » et cliquer sur « Ajouter un fichier CSS » en haut à droite :
 ![image](https://github.com/user-attachments/assets/9c2d5c8d-85fc-40ed-b820-2dd3e7bc29fd)
 
-5-	Pour rajouter le fichier CSS précédemment téléchargé dans l’étape 1, cliquer sur l’icône crayon pour ajouter une ligne : 
+5-	Pour rajouter le fichier CSS précédemment téléchargé dans l’étape 2, cliquer sur l’icône crayon pour ajouter une ligne : 
 ![image](https://github.com/user-attachments/assets/f761664c-d596-4d16-b090-262cacce9ee1)
 
 6-	Cliquer sur le fichier CSS pour le sélectionner puis sur ouvrir : 

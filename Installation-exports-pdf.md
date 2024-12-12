@@ -25,7 +25,7 @@ Pour injecter les fichiers vous devez importer `print.js` dans `KARUTA-Configura
 
 **Pour plus d'informations vous pouvez suivre ce tuto d'installation concernant l'import des fichiers .js.**
 
-1-	Télécharger le fichier .js en cliquant sur cette icône : 
+1-	Dans le dossier "optional-export" du Karuta-deployer, télécharger le fichier .js en cliquant sur cette icône : 
 ![image](https://github.com/user-attachments/assets/4b65e513-6b91-4d25-9c27-e28b8ce3e580)
 
 2-	Puis télécharger le fichier CSS de la même manière : 

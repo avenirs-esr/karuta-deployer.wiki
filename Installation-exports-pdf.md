@@ -25,11 +25,10 @@ Pour injecter les fichiers vous devez importer `print.js` dans `KARUTA-Configura
 
 **Pour plus d'informations vous pouvez suivre ce tuto d'installation concernant l'import des fichiers .js.**
 
-1-	Télécharger le fichier JS ici : https://github.com/avenirs-esr/karuta-deployer/blob/5a2f4f63b532efd7cb25abc0dc82fac5c1f2f9e6/etc/model/optional-export/print.js
-En cliquant sur cette icône : 
+1-	Télécharger le fichier .js en cliquant sur cette icône : 
 ![image](https://github.com/user-attachments/assets/4b65e513-6b91-4d25-9c27-e28b8ce3e580)
 
-2-	Puis télécharger le fichier CSS de la même manière :  https://github.com/avenirs-esr/karuta-deployer/blob/5a2f4f63b532efd7cb25abc0dc82fac5c1f2f9e6/etc/model/optional-export/print.scss
+2-	Puis télécharger le fichier CSS de la même manière : 
 ![image](https://github.com/user-attachments/assets/a0af118e-0f36-4b71-b519-c4bb81f4a230)
 
 3-	En tant qu’admin, sur votre serveur, aller dans le dossier « KARUTA-Configuration » puis cliquer sur « KARUTA - CONFIGURATION – TECH » :

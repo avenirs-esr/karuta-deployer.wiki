@@ -1,4 +1,4 @@
-## [FAQ et ressources tutos/guides](FAQ)
+## [FAQ et ressources tutos guides](FAQ et ressources tutos guides)
 ## Installations Karuta
   * [KAPC+ 1.4.0](Installation-de-Karuta-avec-KAPC-1.4.0)
   * [Option exports PDF de pages](Installation-exports-pdf)

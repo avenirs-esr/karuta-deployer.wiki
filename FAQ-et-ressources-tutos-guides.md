@@ -1,6 +1,6 @@
 Vous pourrez retrouver ici : 
 
-1- Des guides et vidéos détaillés par utilisateurs : 
+1- Des guides et vidéos détaillés par utilisateurs (admin, enseignant, étudiant et tuteurs/pairs) : 
 https://nextcloud.recia.fr/index.php/s/9Bfoj55N6KweNbZ
 
 2- Une FAQ concernant les thèmes suivant : 

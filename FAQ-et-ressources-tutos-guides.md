@@ -2,6 +2,7 @@
 
 0- **Une présentation de KAPC+ partie APC** : 
 https://pod.recia.fr/video/0169-tuto-kapc-135-en-synthese/
+
 Et de **la partie Projet de Vie** : 
 https://amupod.univ-amu.fr/media/videos/3f17788936c84d9f570fa3156e0e6b60bab2267a1c1e0fb881d5234428b44279/projet-de-vie1.mp4
 
@@ -13,13 +14,16 @@ https://nextcloud.recia.fr/index.php/s/9Bfoj55N6KweNbZ
 - FAQ enseignant
 - FAQ administrateur
 - FAQ ingénieur pédagogique
+
 Disponible ici : https://nextcloud.recia.fr/index.php/s/fxQPtXz7K2RnwKT
 
 3- **De nombreuses vidéos tuto** : 
 Pour les enseignants : 
 https://infotuto.univ-lille.fr/fiche/karuta-enseignant
+
 Pour les étudiants : 
 https://infotuto.univ-lille.fr/fiche/karuta-etudiant
+
 Et pour tous : 
 https://ubotv.univ-brest.fr/search/?q=kapc
 

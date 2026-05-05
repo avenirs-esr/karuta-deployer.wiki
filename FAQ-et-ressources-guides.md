@@ -26,6 +26,8 @@ https://infotuto.univ-lille.fr/fiche/karuta-etudiant
 Et pour tous : 
 https://ubotv.univ-brest.fr/search/?q=kapc
 
+4- Le livre du Karutard de l'UPJV : https://extra.u-picardie.fr/nextcloud/index.php/s/c6g3QdFPCKJcrXJ?dir=/&editing=false&openfile=true
+
 N'hésitez pas à nous contacter si vous souhaitez partager du contenu : adrien.prugnaud@recia.fr
 
 **De plus, de nombreux guides et tuto sont disponibles sur le site Avenir(s)** : https://avenirs-esr.fr/

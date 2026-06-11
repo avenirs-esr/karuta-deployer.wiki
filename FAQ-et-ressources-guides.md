@@ -4,7 +4,7 @@
 
 1- **[Des guides et vidéos détaillés par utilisateurs](https://nextcloud.recia.fr/index.php/s/9Bfoj55N6KweNbZ)** (admin, enseignant, étudiant et tuteurs/pairs)
 
-2- ****Guides KAPC+ du réseau Polytech**** : 
+2- **Guides KAPC+ du réseau Polytech** : 
 [Lien vers les ressources apprenant](https://view.genially.com/675c0795cefe33dfdff329fb) et [lien vers les ressources enseignant](https://view.genially.com/67b307a24ec742f4f439a557)](https://view.genially.com/67b307a24ec742f4f439a557)
 
 3- **[Une FAQ concernant les thèmes suivant](https://nextcloud.recia.fr/index.php/s/fxQPtXz7K2RnwKT)** : 
@@ -18,7 +18,7 @@
 - [Pour les apprentants](https://infotuto.univ-lille.fr/fiche/karuta-etudiant)
 - [Et pour tous](https://ubotv.univ-brest.fr/search/?q=kapc)
 
-5- **[Le livre du Karutard de l'UPJV (https://extra.u-picardie.fr/nextcloud/index.php/s/c6g3QdFPCKJcrXJ?dir=/&editing=false&openfile=true)**
+5- **[Le livre du Karutard de l'UPJV](https://extra.u-picardie.fr/nextcloud/index.php/s/c6g3QdFPCKJcrXJ?dir=/&editing=false&openfile=true)**
 
 N'hésitez pas à nous contacter si vous souhaitez partager du contenu : adrien.prugnaud@recia.fr
 

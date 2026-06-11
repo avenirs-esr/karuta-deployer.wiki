@@ -1,12 +1,10 @@
 **Vous pourrez retrouver ici** : 
 
-0- **[text](https://pod.recia.fr/video/0169-tuto-kapc-135-en-synthese/)** : 
-https://pod.recia.fr/video/0169-tuto-kapc-135-en-synthese/
+0- **[Une présentation de la parti APC](https://pod.recia.fr/video/0169-tuto-kapc-135-en-synthese/)**
 
-Et de **la partie Projet de Vie** : 
-https://amupod.univ-amu.fr/media/videos/3f17788936c84d9f570fa3156e0e6b60bab2267a1c1e0fb881d5234428b44279/projet-de-vie1.mp4
+Et de la **[partie Projet de Vie](https://amupod.univ-amu.fr/media/videos/3f17788936c84d9f570fa3156e0e6b60bab2267a1c1e0fb881d5234428b44279/projet-de-vie1.mp4)**
 
-1- **Des guides et vidéos détaillés par utilisateurs** (admin, enseignant, étudiant et tuteurs/pairs) : https://nextcloud.recia.fr/index.php/s/9Bfoj55N6KweNbZ
+1- **[Des guides et vidéos détaillés par utilisateurs](https://nextcloud.recia.fr/index.php/s/9Bfoj55N6KweNbZ)** (admin, enseignant, étudiant et tuteurs/pairs)
 
 2- ****Guides KAPC+ du réseau Polytech**** : 
 

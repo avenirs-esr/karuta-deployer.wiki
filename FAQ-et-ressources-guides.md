@@ -2,31 +2,33 @@
 
 0- **Une présentation de KAPC+ partie APC** : 
 https://pod.recia.fr/video/0169-tuto-kapc-135-en-synthese/
-
 Et de **la partie Projet de Vie** : 
 https://amupod.univ-amu.fr/media/videos/3f17788936c84d9f570fa3156e0e6b60bab2267a1c1e0fb881d5234428b44279/projet-de-vie1.mp4
 
 1- **Des guides et vidéos détaillés par utilisateurs** (admin, enseignant, étudiant et tuteurs/pairs) : https://nextcloud.recia.fr/index.php/s/9Bfoj55N6KweNbZ
 
-2- **Une FAQ concernant les thèmes suivant** : 
+2- ****Guides KAPC+ du réseau Polytech**** : 
+Lien vers les ressources apprenant : 
+https://view.genially.com/675c0795cefe33dfdff329fb
+Lien vers les ressources enseignant :
+https://view.genially.com/67b307a24ec742f4f439a557
+
+3- **Une FAQ concernant les thèmes suivant** : 
 - FAQ étudiant
 - FAQ enseignant
 - FAQ administrateur
 - FAQ ingénieur pédagogique
-
 Disponible ici : https://nextcloud.recia.fr/index.php/s/fxQPtXz7K2RnwKT
 
-3- **De nombreuses vidéos tuto** : 
+4- **De nombreuses vidéos tuto** : 
 Pour les enseignants : 
 https://infotuto.univ-lille.fr/fiche/karuta-enseignant
-
 Pour les étudiants : 
 https://infotuto.univ-lille.fr/fiche/karuta-etudiant
-
 Et pour tous : 
 https://ubotv.univ-brest.fr/search/?q=kapc
 
-4- **Le livre du Karutard de l'UPJV** : https://extra.u-picardie.fr/nextcloud/index.php/s/c6g3QdFPCKJcrXJ?dir=/&editing=false&openfile=true
+5- **Le livre du Karutard de l'UPJV** : https://extra.u-picardie.fr/nextcloud/index.php/s/c6g3QdFPCKJcrXJ?dir=/&editing=false&openfile=true
 
 N'hésitez pas à nous contacter si vous souhaitez partager du contenu : adrien.prugnaud@recia.fr
 

@@ -1,6 +1,6 @@
 **Vous pourrez retrouver ici** : 
 
-0- **Une présentation de KAPC+ partie APC** : 
+0- **[text](https://pod.recia.fr/video/0169-tuto-kapc-135-en-synthese/)** : 
 https://pod.recia.fr/video/0169-tuto-kapc-135-en-synthese/
 
 Et de **la partie Projet de Vie** : 

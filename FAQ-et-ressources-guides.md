@@ -9,6 +9,7 @@ https://amupod.univ-amu.fr/media/videos/3f17788936c84d9f570fa3156e0e6b60bab2267a
 1- **Des guides et vidéos détaillés par utilisateurs** (admin, enseignant, étudiant et tuteurs/pairs) : https://nextcloud.recia.fr/index.php/s/9Bfoj55N6KweNbZ
 
 2- ****Guides KAPC+ du réseau Polytech**** : 
+
 Lien vers les ressources apprenant : 
 https://view.genially.com/675c0795cefe33dfdff329fb
 
@@ -23,11 +24,14 @@ https://view.genially.com/67b307a24ec742f4f439a557
 
 Disponible ici : https://nextcloud.recia.fr/index.php/s/fxQPtXz7K2RnwKT
 
-4- **De nombreuses vidéos tuto** : 
+4- **De nombreuses vidéos tuto** :
+ 
 Pour les enseignants : 
 https://infotuto.univ-lille.fr/fiche/karuta-enseignant
+
 Pour les étudiants : 
 https://infotuto.univ-lille.fr/fiche/karuta-etudiant
+
 Et pour tous : 
 https://ubotv.univ-brest.fr/search/?q=kapc
 

@@ -2,6 +2,7 @@
 
 0- **Une présentation de KAPC+ partie APC** : 
 https://pod.recia.fr/video/0169-tuto-kapc-135-en-synthese/
+
 Et de **la partie Projet de Vie** : 
 https://amupod.univ-amu.fr/media/videos/3f17788936c84d9f570fa3156e0e6b60bab2267a1c1e0fb881d5234428b44279/projet-de-vie1.mp4
 
@@ -10,6 +11,7 @@ https://amupod.univ-amu.fr/media/videos/3f17788936c84d9f570fa3156e0e6b60bab2267a
 2- ****Guides KAPC+ du réseau Polytech**** : 
 Lien vers les ressources apprenant : 
 https://view.genially.com/675c0795cefe33dfdff329fb
+
 Lien vers les ressources enseignant :
 https://view.genially.com/67b307a24ec742f4f439a557
 
@@ -18,6 +20,7 @@ https://view.genially.com/67b307a24ec742f4f439a557
 - FAQ enseignant
 - FAQ administrateur
 - FAQ ingénieur pédagogique
+
 Disponible ici : https://nextcloud.recia.fr/index.php/s/fxQPtXz7K2RnwKT
 
 4- **De nombreuses vidéos tuto** : 

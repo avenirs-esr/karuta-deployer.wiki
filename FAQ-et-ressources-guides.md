@@ -6,7 +6,7 @@
 
 2- **Guides KAPC+ du réseau Polytech** : 
 [Lien vers les ressources apprenant](https://view.genially.com/675c0795cefe33dfdff329fb)
-[lien vers les ressources enseignant](https://view.genially.com/67b307a24ec742f4f439a557)](https://view.genially.com/67b307a24ec742f4f439a557)
+[lien vers les ressources enseignant](https://view.genially.com/67b307a24ec742f4f439a557)
 
 3- **[Une FAQ concernant les thèmes suivant](https://nextcloud.recia.fr/index.php/s/fxQPtXz7K2RnwKT)** : 
 - FAQ étudiant

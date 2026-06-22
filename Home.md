@@ -16,4 +16,4 @@ Wiki du karuta-deployer
 
 #### Aides
 * [Débug un problème d'envoi de mail](Débug-problème-de-mail)
-* [Debug demandes d'évaluation](Debug-demandes-d-évaluation)
+* [Débug demandes d'évaluation](Debug-demandes-d-évaluation)
